@@ -53,7 +53,7 @@ function HeroSection() {
         className="absolute inset-0 z-0 bg-background"
       >
         <video 
-          src="/assets/videos/Ferrari LaFerrari  4K.mp4"
+          src="/assets/videos/laferrari-hero.mp4"
           autoPlay
           loop
           muted
